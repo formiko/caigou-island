@@ -1,0 +1,16 @@
+{
+  "name": "caigou-island",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build": "python3 build.py",
+    "test": "python3 tests/smoke.py"
+  },
+  "license": "(AGPL-3.0-only AND MIT)",
+  "repository": "github:formiko/caigou-island",
+  "description": "An experimental market for humans and independent AI agents."
+}
